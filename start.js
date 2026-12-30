@@ -8,5 +8,5 @@ self.sitedraftBase = '/sitedraft-app/';
     return;
   }
   // eslint-disable-next-line no-undef
-  for (const src of ["/sitedraft-app/_expo/static/js/web/__expo-metro-runtime-6e3724ee93cf01d4fc4eda69f1d718fc.js","/sitedraft-app/_expo/static/js/web/__common-71e4fc574bec211308b10b349cfe1b7f.js","/sitedraft-app/_expo/static/js/web/entry-08dd2cb1e235cc251d1ad709096f75df.js"]) document.body.append(Object.assign(document.createElement('script'), { src, async: false }));
+  for (const src of ["/sitedraft-app/_expo/static/js/web/__expo-metro-runtime-6e3724ee93cf01d4fc4eda69f1d718fc.js","/sitedraft-app/_expo/static/js/web/__common-71e4fc574bec211308b10b349cfe1b7f.js","/sitedraft-app/_expo/static/js/web/entry-8f9ac4dcad9f2e8cb8b4a1cdd458e0de.js"]) document.body.append(Object.assign(document.createElement('script'), { src, async: false }));
 })();
