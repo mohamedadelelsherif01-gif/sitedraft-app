@@ -1,6 +1,6 @@
 // The first script of the installable version.
 self.sitedraftBase = '/sitedraft-app/';
-self.sitedraftBuild = '2026-12-30 12:22 UTC';
+self.sitedraftBuild = '2026-12-30 13:03 UTC';
 (() => {
   if ('serviceWorker' in navigator) {
     // An app that is opened for the first time is not an update.
@@ -20,5 +20,5 @@ self.sitedraftBuild = '2026-12-30 12:22 UTC';
     return;
   }
   // eslint-disable-next-line no-undef
-  for (const src of ["/sitedraft-app/_expo/static/js/web/__expo-metro-runtime-6e3724ee93cf01d4fc4eda69f1d718fc.js","/sitedraft-app/_expo/static/js/web/__common-71e4fc574bec211308b10b349cfe1b7f.js","/sitedraft-app/_expo/static/js/web/entry-678c9e8c2c0ea8158ac1d9589c5833c3.js"]) document.body.append(Object.assign(document.createElement('script'), { src, async: false }));
+  for (const src of ["/sitedraft-app/_expo/static/js/web/__expo-metro-runtime-6e3724ee93cf01d4fc4eda69f1d718fc.js","/sitedraft-app/_expo/static/js/web/__common-490f51de3443b0d358ea632a8b8de0a9.js","/sitedraft-app/_expo/static/js/web/entry-bd3b6da7cdcf0680fe344e56bb29c419.js"]) document.body.append(Object.assign(document.createElement('script'), { src, async: false }));
 })();
